@@ -1,0 +1,200 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Alia Nafisa</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+<body>
+
+    <audio id="music" loop>
+        <source src="Alyah - Sesal Separuh Nyawa _ (Video Lirik).mp4" type="audio/mpeg">
+    </audio>
+
+    <button class="music-btn" onclick="toggleMusic()">
+        ♫ Music
+    </button>
+
+    <div class="container">
+
+        <h1 class="heading">A Little Book For You</h1>
+        <p class="description">Made specially for Alia Nafisa ♡</p>
+
+        <div class="book" id="book">
+
+            <!-- COVER -->
+            <div class="paper" id="p1">
+                <div class="front cover">
+                    <div class="content">
+                        <p class="small">A SPECIAL LITTLE BOOK</p>
+                        <h2>For Alia<br>Nafisa ♡</h2>
+                        <p>Some words from my heart.</p>
+                        <button onclick="startBook()">Open Book →</button>
+                    </div>
+                </div>
+
+                <div class="back">
+                    <div class="content">
+                        <h2>Dear Alia,</h2>
+                        <p>
+                            Before you continue, I just want
+                            you to know that this little book
+                            was made especially for you.
+                        </p>
+                        <p>Take your time reading it.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 1 -->
+            <div class="paper" id="p2">
+                <div class="front">
+                    <div class="content">
+                        <span>01 — A LITTLE INTRODUCTION</span>
+                        <h2>Why this book?</h2>
+                        <p>
+                            Sometimes, words are difficult
+                            to express through ordinary messages.
+                        </p>
+                        <p>
+                            So I decided to make something
+                            a little different for you.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="back">
+                    <div class="content">
+                        <span>02 — A LITTLE MESSAGE</span>
+                        <h2>Something honest.</h2>
+                        <p>
+    Alia, I know I am not perfect. Sometimes I make
+    mistakes without realising how they affect others,
+    and I don't always know how to express what I truly feel.
+</p>
+
+<p>
+    I know that saying sorry doesn't automatically
+    make everything okay. But I want you to know that
+    I never intended to hurt or disappoint you.
+</p>
+
+<p>
+    I'm truly sorry, Alia. I hope you know that
+    I genuinely mean every word of this apology.
+</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 2 -->
+            <div class="paper" id="p3">
+                <div class="front">
+                    <div class="content">
+                        <span>03 — LITTLE MEMORIES</span>
+                        <h2>Some pictures.</h2>
+
+                        <img src="alia1.jpeg" alt="Memory 1">
+
+                        <p class="caption">
+                            A little moment to remember.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="back">
+                    <div class="content">
+                        <span>04 — ANOTHER MEMORY</span>
+                        <h2>Another page.</h2>
+
+                        <img src="alia2.jpeg" alt="Memory 2">
+
+                        <p class="caption">
+                            Some moments are worth keeping.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE 3 -->
+            <div class="paper" id="p4">
+                <div class="front">
+                    <div class="content">
+                        <span>05 — WHAT I APPRECIATE</span>
+                        <h2>Thank you.</h2>
+                       <p>
+    Thank you for being someone I got the chance to know.
+    I'm grateful that our paths crossed, and I truly
+    appreciate having you in my life.
+</p>
+
+<p>
+    I appreciate every conversation, every little moment,
+    and the memories we've shared. Even the simplest
+    things can mean a lot to me.
+</p>
+                    </div>
+                </div>
+
+                <div class="back">
+                    <div class="content">
+                        <span>06 — A LETTER FOR YOU</span>
+                        <h2>Dear Alia Nafisa,</h2>
+                        <p>
+                            I don't expect this little book
+                            to change everything.
+                        </p>
+                        <p>
+                            I simply wanted to show you
+                            that I care enough to put effort
+                            into expressing myself.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FINAL COVER -->
+            <div class="paper" id="p5">
+                <div class="front">
+                    <div class="content">
+                        <span>07 — ONE LAST THING</span>
+                        <h2>No pressure.</h2>
+                        <p>
+                            Take your time.
+                            I'll respect your feelings
+                            and whatever you decide.
+                        </p>
+                        <p>
+                            Thank you for reading until here.
+                        </p>
+                        <h3>— Akmal ♡</h3>
+                    </div>
+                </div>
+
+                <div class="back cover">
+                    <div class="content">
+                        <p class="small">THE END</p>
+                        <h2>That's all,<br>Alia.</h2>
+                        <p>A little book made with sincerity.</p>
+                        <button onclick="restartBook()">Read Again ↺</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="controls">
+            <button id="prev" onclick="prevPage()">← Previous</button>
+            <span id="pageNumber">Cover</span>
+            <button id="next" onclick="nextPage()">Next →</button>
+        </div>
+
+        <p class="footer">Made with sincerity, by Akmal.</p>
+
+    </div>
+
+    <script src="function.js"></script>
+</body>
+</html>
